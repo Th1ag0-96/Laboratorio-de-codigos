@@ -1,0 +1,17 @@
+body {background-color: #979BAE;
+}
+h1{
+	color: white;
+	font-family: Merriweather;
+	font-size: 40px;
+	text-shadow: 2px 2px 2px black;
+	background: #414761;
+}
+h2,h3{
+	color:black;
+	font-family: Verdana;
+}
+h3 {
+	text-shadow: 5px 5px 5px #414761;
+
+}
