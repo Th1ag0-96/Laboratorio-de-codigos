@@ -9,7 +9,6 @@ def validar_entrada(mensagem):
         else:
             return entrada
     
-
 a = validar_entrada("Digite um valor inteiro: ")
 b = validar_entrada("Digite outro valor inteiro: ")
 
